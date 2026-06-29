@@ -33,7 +33,7 @@ export function TemplateCard({ template, className }: TemplateCardProps) {
     <Card
       tabIndex={0}
       className={cn(
-        "h-full transition-shadow focus-visible:ring-3 focus-visible:ring-ring/50 hover:shadow-sm",
+        "h-full ring-primary/10 transition-shadow focus-visible:ring-3 focus-visible:ring-ring/50 hover:shadow-sm hover:ring-primary/20",
         className,
       )}
     >

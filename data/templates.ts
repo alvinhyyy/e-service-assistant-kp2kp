@@ -15,44 +15,68 @@ export const chatTemplates: ChatTemplate[] = [
     updatedAt: "2026-06-26",
   },
   {
-    id: "template-general-menunggu-pengecekan",
-    slug: "permintaan-menunggu-pengecekan",
-    title: "Permintaan menunggu pengecekan",
-    category: "GENERAL",
-    description:
-      "Digunakan saat petugas perlu memeriksa informasi melalui sistem atau dokumen pendukung.",
-    content:
-      "Baik, Bapak/Ibu [Nama Wajib Pajak].\n\nMohon menunggu sekitar [Waktu Tunggu] karena kami perlu melakukan pengecekan terlebih dahulu. Kami akan memberikan informasi lanjutan setelah proses pengecekan selesai.\n\nPastikan pesan ini disesuaikan dengan kondisi layanan sebelum dikirim.",
-    keywords: ["menunggu", "pengecekan", "proses", "sistem"],
-    status: "ACTIVE",
-    updatedAt: "2026-06-26",
-  },
-  {
-    id: "template-general-penutup-pelayanan",
-    slug: "penutup-pelayanan",
-    title: "Penutup pelayanan",
-    category: "GENERAL",
-    description:
-      "Penutup percakapan setelah informasi layanan selesai diberikan.",
-    content:
-      "Terima kasih, Bapak/Ibu [Nama Wajib Pajak].\n\nInformasi yang kami sampaikan bersifat panduan awal. Apabila masih ada kendala, Bapak/Ibu dapat menghubungi kembali layanan kami atau berkonsultasi dengan petugas.\n\nMohon pastikan seluruh informasi penting sudah sesuai sebelum percakapan ditutup.",
-    keywords: ["penutup", "selesai", "terima kasih", "akhir chat"],
-    status: "ACTIVE",
-    updatedAt: "2026-06-26",
-  },
-  {
     id: "template-npwp-informasi-awal",
     slug: "informasi-awal-pendaftaran-npwp",
-    title: "Informasi awal pendaftaran NPWP",
+    title: "Pendaftaran NPWP mandiri",
     category: "NPWP",
     description:
-      "Arahan singkat untuk Wajib Pajak yang menanyakan pendaftaran NPWP.",
+      "Arahan WhatsApp untuk Wajib Pajak yang menanyakan pendaftaran NPWP.",
     content:
-      "Bapak/Ibu [Nama Wajib Pajak], untuk pendaftaran NPWP, silakan siapkan data identitas dan dokumen pendukung sesuai jenis Wajib Pajak.\n\nPetugas akan membantu memberikan arahan umum, namun kelengkapan dan kebenaran data tetap harus diperiksa melalui sistem resmi.\n\nSilakan sesuaikan template ini dengan kebutuhan layanan sebelum dikirim.",
-    keywords: ["npwp", "pendaftaran", "registrasi", "dokumen"],
+      "Halo Kak, selamat pagi/siang/sore.\nTerima kasih telah menghubungi layanan kami.\n\nUntuk pendaftaran NPWP dapat dilakukan secara mandiri melalui website https://coretaxdjp.pajak.go.id/ atau datang langsung ke kantor pajak terdekat ya.\n\nSebelum melakukan pendaftaran, mohon siapkan:\n\n* Kartu Keluarga (KK)\n* Kartu Tanda Penduduk (KTP)\n* Alamat email aktif yang dapat diakses melalui HP dan pastikan kapasitas penyimpanan email tidak penuh\n* Nomor HP aktif yang telah terisi pulsa minimal Rp1.500 untuk menerima kode verifikasi melalui SMS\n\nApabila mengalami kendala selama proses pendaftaran, silakan menghubungi kami kembali atau datang ke kantor pajak terdekat.\nTerima kasih.",
+    keywords: [
+      "npwp",
+      "pendaftaran",
+      "registrasi",
+      "ktp",
+      "kk",
+      "email",
+      "sms",
+      "pulsa",
+    ],
     relatedServiceSlug: "pendaftaran-npwp",
     status: "ACTIVE",
     updatedAt: "2026-06-26",
+  },
+  {
+    id: "template-npwp-belum-18-tahun",
+    slug: "npwp-belum-18-tahun",
+    title: "WP belum 18 tahun",
+    category: "NPWP",
+    description:
+      "Arahan awal saat Wajib Pajak belum berusia 18 tahun dan menanyakan pendaftaran NPWP.",
+    content:
+      "Halo Kak, selamat pagi/siang/sore.\n\nUntuk saat ini, apabila belum berusia 18 tahun, pada umumnya belum dapat mendaftarkan NPWP secara mandiri.\n\nApabila NPWP diperlukan dalam waktu dekat, silakan dapat menggunakan NPWP orang tua atau digabungkan dengan orang tua sesuai ketentuan yang berlaku.\n\nJika masih ada yang ingin ditanyakan atau memerlukan informasi lebih lanjut, silakan menghubungi kami kembali.\nTerima kasih.",
+    keywords: [
+      "npwp",
+      "belum 18 tahun",
+      "di bawah umur",
+      "npwp orang tua",
+      "anak",
+    ],
+    relatedServiceSlug: "pendaftaran-npwp",
+    status: "ACTIVE",
+    updatedAt: "2026-06-29",
+  },
+  {
+    id: "template-npwp-istri",
+    slug: "pembuatan-npwp-istri",
+    title: "Pembuatan NPWP istri",
+    category: "NPWP",
+    description:
+      "Arahan awal untuk pertanyaan pendaftaran NPWP istri yang sudah menikah.",
+    content:
+      "Halo Kak, selamat pagi/siang/sore.\n\nApabila Ibu yang sudah menikah ingin mendaftarkan NPWP, mohon dipastikan terlebih dahulu bahwa suami telah terdaftar sebagai Wajib Pajak.\n\nSelanjutnya, mohon diinformasikan apakah kewajiban perpajakannya ingin:\n\n1. Digabung dengan suami; atau\n2. Dipisah dari suami.\n\nSilakan sampaikan pilihan tersebut agar kami dapat memberikan informasi mengenai proses pendaftaran yang sesuai.\nTerima kasih.",
+    keywords: [
+      "npwp istri",
+      "istri",
+      "menikah",
+      "suami",
+      "digabung",
+      "dipisah",
+    ],
+    relatedServiceSlug: "pendaftaran-npwp",
+    status: "ACTIVE",
+    updatedAt: "2026-06-29",
   },
   {
     id: "template-npwp-lengkapi-data",
@@ -113,13 +137,20 @@ export const chatTemplates: ChatTemplate[] = [
   {
     id: "template-billing-informasi-awal",
     slug: "informasi-awal-pembuatan-kode-billing",
-    title: "Informasi awal pembuatan kode billing",
+    title: "Pembuatan kode billing",
     category: "BILLING",
     description:
-      "Informasi awal untuk membantu Wajib Pajak memahami pembuatan kode billing.",
+      "Pesan pengantar saat kode billing telah dibuat dan dilampirkan.",
     content:
-      "Bapak/Ibu [Nama Wajib Pajak], untuk pembuatan kode billing, siapkan informasi [Jenis Pembayaran], [Masa Pajak], dan [Nominal] sesuai arahan petugas.\n\nPastikan data pembayaran diperiksa kembali sebelum kode billing dibuat. Petugas dapat membantu memberi arahan umum sesuai kondisi layanan.\n\nGanti seluruh placeholder sebelum pesan dikirim.",
-    keywords: ["billing", "kode billing", "pembayaran", "masa pajak"],
+      "Halo Kak, selamat pagi/siang/sore.\n\nBerikut kami lampirkan kode billing dalam format PDF.\nMohon diteliti kembali data pada kode billing tersebut, seperti jenis pajak, masa/tahun pajak, nominal, dan identitas Wajib Pajak sebelum melakukan pembayaran.\n\nApabila terdapat data yang kurang sesuai atau masih ada yang ingin ditanyakan, silakan menghubungi kami kembali.\nTerima kasih.",
+    keywords: [
+      "billing",
+      "kode billing",
+      "pdf",
+      "pembayaran",
+      "masa pajak",
+      "nominal",
+    ],
     relatedServiceSlug: "pembuatan-kode-billing",
     status: "ACTIVE",
     updatedAt: "2026-06-26",

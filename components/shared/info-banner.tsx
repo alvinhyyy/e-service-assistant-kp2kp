@@ -26,7 +26,7 @@ export function InfoBanner({
         "flex gap-3 rounded-xl border p-4 sm:p-5",
         variant === "warning"
           ? "border-amber-200 bg-amber-50 text-amber-950"
-          : "border-border bg-secondary/60",
+          : "border-primary/15 bg-secondary/70",
         className,
       )}
     >

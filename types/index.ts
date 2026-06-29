@@ -26,6 +26,8 @@ export type ServiceRequirement = {
 
 export type ServiceStep = {
   id: string;
+  group?: string;
+  groupDescription?: string;
   title: string;
   description: string;
   note?: string;
@@ -35,6 +37,13 @@ export type ServiceIssue = {
   id: string;
   question: string;
   answer: string;
+};
+
+export type ServiceAdditionalSection = {
+  id: string;
+  title: string;
+  description?: string;
+  items: string[];
 };
 
 export type ServiceIconName = "file-text" | "user-check" | "receipt";
@@ -78,6 +87,7 @@ export type ServiceItem = {
   requirements: ServiceRequirement[];
   steps: ServiceStep[];
   commonIssues: ServiceIssue[];
+  additionalSections?: ServiceAdditionalSection[];
   videoUrl: string | null;
   officialUrl: string | null;
   estimatedTime: string | null;

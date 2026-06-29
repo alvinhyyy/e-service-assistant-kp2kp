@@ -6,13 +6,13 @@ import { ExternalLinkButton } from "@/components/shared/external-link-button";
 import { InfoBanner } from "@/components/shared/info-banner";
 import { ServiceChecklist } from "@/components/layanan/service-checklist";
 import { ServiceCommonIssues } from "@/components/layanan/service-common-issues";
+import { ServiceIcon } from "@/components/layanan/service-icon";
 import { ServiceStepList } from "@/components/layanan/service-step-list";
 import { ServiceVideo } from "@/components/layanan/service-video";
 import { Separator } from "@/components/ui/separator";
 import { SERVICE_FALLBACK_TEXT } from "@/modules/layanan/constants";
 import {
   formatServiceUpdatedAt,
-  getServiceIcon,
   getServiceStatusLabel,
   getServiceStatusVariant,
 } from "@/modules/layanan/mapper";
@@ -30,18 +30,18 @@ export function ServiceDetail({
   relatedFaqs = [],
   relatedTemplates = [],
 }: ServiceDetailProps) {
-  const Icon = getServiceIcon(service.iconName);
   const statusLabel = getServiceStatusLabel(service.status);
   const statusVariant = getServiceStatusVariant(service.status);
   const relatedFaqLinks = relatedFaqs.slice(0, 2);
   const relatedTemplateLinks = relatedTemplates.slice(0, 2);
+  const additionalSections = service.additionalSections ?? [];
 
   return (
     <article className="space-y-10">
       <header className="space-y-4">
         <div className="flex flex-wrap items-start gap-4">
           <div className="flex size-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
-            <Icon aria-hidden="true" className="size-6" />
+            <ServiceIcon iconName={service.iconName} className="size-6" />
           </div>
 
           <div className="min-w-0 flex-1 space-y-3">
@@ -72,6 +72,40 @@ export function ServiceDetail({
       <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_320px] lg:gap-12">
         <div className="min-w-0 space-y-10">
           <ServiceStepList steps={service.steps} />
+
+          {additionalSections.map((section) => (
+            <section
+              key={section.id}
+              className="space-y-4"
+              aria-labelledby={`${section.id}-heading`}
+            >
+              <div>
+                <h2
+                  id={`${section.id}-heading`}
+                  className="text-lg font-medium text-foreground"
+                >
+                  {section.title}
+                </h2>
+                {section.description ? (
+                  <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+                    {section.description}
+                  </p>
+                ) : null}
+              </div>
+
+              <ul className="space-y-3">
+                {section.items.map((item) => (
+                  <li
+                    key={item}
+                    className="rounded-xl border border-primary/10 bg-card p-4 text-sm leading-relaxed text-muted-foreground"
+                  >
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
+
           <ServiceCommonIssues issues={service.commonIssues} />
 
           <section className="space-y-4" aria-labelledby="related-faq-heading">

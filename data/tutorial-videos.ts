@@ -6,10 +6,10 @@ export const tutorialVideos: TutorialVideo[] = [
     serviceSlug: "pendaftaran-npwp",
     title: "Tutorial Pendaftaran NPWP",
     description:
-      "Video tutorial pendaftaran NPWP akan ditambahkan setelah dikonfirmasi pihak KP2KP.",
-    url: null,
-    sourceLabel: null,
-    status: "PENDING_CONFIRMATION",
+      "Video tutorial pendaftaran NPWP sesuai tautan yang diberikan pihak KP2KP.",
+    url: "https://www.youtube.com/watch?v=NyAoNVVAnTo",
+    sourceLabel: "YouTube",
+    status: "VERIFIED",
     updatedAt: "2026-06-26",
   },
   {
@@ -17,10 +17,10 @@ export const tutorialVideos: TutorialVideo[] = [
     serviceSlug: "aktivasi-akun-coretax",
     title: "Tutorial Aktivasi Akun Coretax",
     description:
-      "Video tutorial aktivasi akun Coretax akan ditambahkan setelah dikonfirmasi pihak KP2KP.",
-    url: null,
-    sourceLabel: null,
-    status: "PENDING_CONFIRMATION",
+      "Video tutorial aktivasi akun Coretax sesuai tautan yang diberikan pihak KP2KP.",
+    url: "https://www.youtube.com/watch?v=w5I7g5OeOEQ",
+    sourceLabel: "YouTube",
+    status: "VERIFIED",
     updatedAt: "2026-06-26",
   },
   {

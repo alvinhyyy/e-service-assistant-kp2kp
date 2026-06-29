@@ -52,9 +52,13 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
             Tips Pencarian
           </h2>
           <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-muted-foreground">
-            <li>Gunakan kata utama, misalnya "billing".</li>
-            <li>Gunakan nama kendala, misalnya "email tidak masuk".</li>
-            <li>Gunakan nama layanan, misalnya "pendaftaran NPWP".</li>
+            <li>Gunakan kata utama, misalnya &quot;billing&quot;.</li>
+            <li>
+              Gunakan nama kendala, misalnya &quot;email tidak masuk&quot;.
+            </li>
+            <li>
+              Gunakan nama layanan, misalnya &quot;pendaftaran NPWP&quot;.
+            </li>
             <li>
               Jika hasil belum sesuai, buka halaman FAQ atau Layanan Mandiri.
             </li>

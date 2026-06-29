@@ -10,7 +10,7 @@ export const services: ServiceItem[] = [
     shortDescription:
       "Panduan langkah pendaftaran NPWP untuk mendukung proses layanan perpajakan.",
     description:
-      "Panduan ini membantu peserta PKL/Magang memahami persiapan dan alur umum pendaftaran NPWP. Gunakan sebagai referensi sebelum membantu Wajib Pajak melanjutkan proses di sistem resmi.",
+      "Panduan ini membantu peserta PKL/Magang mendampingi pendaftaran NPWP orang pribadi melalui Coretax DJP. Gunakan sebagai referensi kerja dan konsultasikan kepada petugas apabila terdapat kendala atau kondisi khusus.",
     iconName: "file-text",
     href: "/layanan/pendaftaran-npwp",
     keywords: ["npwp", "pendaftaran", "Wajib Pajak", "daftar"],
@@ -22,60 +22,108 @@ export const services: ServiceItem[] = [
     requirements: [
       {
         id: "npwp-req-1",
-        title: "Siapkan identitas Wajib Pajak",
+        title: "Nomor Induk Kependudukan (NIK) dari KTP.",
         description:
-          "Dokumen yang diperlukan perlu dikonfirmasi sesuai kondisi Wajib Pajak.",
+          "Pastikan NIK sesuai dengan KTP Wajib Pajak.",
       },
       {
         id: "npwp-req-2",
-        title: "Siapkan alamat email aktif",
+        title: "Nomor Kartu Keluarga (KK).",
         description:
-          "Email digunakan untuk kebutuhan proses layanan. Pastikan dapat diakses selama proses berlangsung.",
+          "Nomor KK diperlukan untuk proses verifikasi identitas.",
       },
       {
         id: "npwp-req-3",
-        title: "Siapkan nomor telepon aktif",
+        title: "Alamat email aktif.",
         description:
-          "Nomor telepon diperlukan untuk kebutuhan verifikasi atau komunikasi layanan.",
+          "Email harus dapat diakses dan kapasitas penyimpanannya tidak penuh.",
       },
       {
         id: "npwp-req-4",
-        title: "Pastikan data sesuai dokumen",
+        title:
+          "Nomor handphone aktif yang memiliki pulsa untuk menerima SMS verifikasi.",
         description:
-          "Periksa kembali nama, alamat, dan informasi lain agar tidak terjadi perbedaan data.",
+          "Nomor handphone perlu aktif dan memiliki pulsa untuk menerima SMS verifikasi.",
       },
     ],
     steps: [
       {
         id: "npwp-step-1",
-        title: "Konfirmasi kebutuhan pendaftaran",
+        title: "Buka situs resmi Coretax DJP",
         description:
-          "Pastikan Wajib Pajak memang perlu mendaftar NPWP sesuai arahan petugas.",
+          "Buka browser seperti Chrome, Safari, atau browser lain di HP/laptop, lalu kunjungi situs resmi Coretax DJP di https://coretaxdjp.pajak.go.id/.",
       },
       {
         id: "npwp-step-2",
-        title: "Siapkan dokumen dan data",
+        title: "Pilih menu daftar",
         description:
-          "Kumpulkan identitas, email, nomor telepon, dan informasi pendukung lain yang diminta.",
-        note: "Daftar dokumen lengkap perlu dikonfirmasi dengan petugas KP2KP.",
+          "Pada halaman login, klik tombol Daftar atau Pengguna Baru Daftar di Sini.",
       },
       {
         id: "npwp-step-3",
-        title: "Isi data pada sistem resmi",
+        title: "Pilih jenis Wajib Pajak",
         description:
-          "Bantu Wajib Pajak mengisi data dengan teliti sesuai dokumen yang tersedia.",
+          "Pilih jenis Wajib Pajak Perorangan.",
       },
       {
         id: "npwp-step-4",
-        title: "Periksa kembali sebelum mengirim",
+        title: "Pilih aktivasi NIK",
         description:
-          "Pastikan tidak ada kesalahan pengetikan pada nama, alamat, email, dan nomor telepon.",
+          "Jika muncul pertanyaan apakah sudah memiliki NIK, pilih Ya, lalu pilih opsi pendaftaran untuk Aktivasi NIK.",
       },
       {
         id: "npwp-step-5",
-        title: "Simpan bukti proses",
+        title: "Isi formulir identitas",
         description:
-          "Catat langkah yang sudah dilakukan dan informasikan kepada petugas jika ada kendala.",
+          "Isi formulir identitas diri seperti NIK, nama lengkap, tempat tanggal lahir, status perkawinan, agama, pekerjaan, nama ibu kandung, dan nomor KK. Setelah itu klik Verifikasi.",
+      },
+      {
+        id: "npwp-step-6",
+        title: "Verifikasi email dan nomor handphone",
+        description:
+          "Setelah NIK divalidasi oleh Dukcapil, masukkan alamat email dan nomor handphone. Sistem akan mengirimkan kode verifikasi/OTP untuk dimasukkan ke sistem.",
+      },
+      {
+        id: "npwp-step-7",
+        title: "Lengkapi data ekonomi",
+        description:
+          "Lengkapi data ekonomi atau sumber penghasilan. Jika ragu, tanyakan kepada Wajib Pajak pekerjaan saat ini sebagai apa.",
+      },
+      {
+        id: "npwp-step-8",
+        title: "Lengkapi alamat dan titik lokasi",
+        description:
+          "Lengkapi alamat lengkap sesuai KTP. Tandai titik lokasi domisili pada peta yang tersedia di layar.",
+      },
+      {
+        id: "npwp-step-9",
+        title: "Validasi foto wajah",
+        description:
+          "Ikuti proses validasi foto wajah sesuai KTP untuk melengkapi verifikasi identitas.",
+      },
+      {
+        id: "npwp-step-10",
+        title: "Ajukan permohonan",
+        description:
+          "Centang kotak pernyataan terkait kebenaran data, lalu klik Ajukan Permohonan.",
+      },
+    ],
+    additionalSections: [
+      {
+        id: "npwp-after-submission",
+        title: "Setelah Pengajuan",
+        items: [
+          "Jika pengajuan berhasil, sistem akan mengirimkan pemberitahuan ke email terdaftar.",
+          "Kartu NPWP elektronik dan Surat Keterangan Terdaftar (SKT) akan dikirimkan ke email terdaftar.",
+          "Email terdaftar juga dapat memuat Surat Penerbitan Akun yang berisi password sementara untuk login dan mengelola akun perpajakan Wajib Pajak di Coretax DJP.",
+        ],
+      },
+      {
+        id: "npwp-service-note",
+        title: "Catatan untuk Peserta PKL/Magang",
+        items: [
+          "Jika terdapat kendala, kondisi khusus, atau data yang tidak sesuai, peserta PKL/Magang harus berkonsultasi kepada petugas yang berwenang sebelum memberikan informasi lanjutan kepada Wajib Pajak.",
+        ],
       },
     ],
     commonIssues: [
@@ -106,7 +154,7 @@ export const services: ServiceItem[] = [
     shortDescription:
       "Panduan aktivasi akun Coretax agar peserta PKL/Magang dapat membantu proses layanan.",
     description:
-      "Panduan ini membantu peserta PKL/Magang memahami persiapan dan langkah umum aktivasi akun Coretax. Proses resmi tetap dilakukan melalui sistem Coretax DJP.",
+      "Aktivasi akun Coretax dapat dilakukan secara online melalui portal resmi https://coretaxdjp.pajak.go.id/. Siapkan NPWP atau NIK yang telah dipadankan, pastikan email yang digunakan aktif, dan ikuti langkah sesuai kondisi Wajib Pajak.",
     iconName: "user-check",
     href: "/layanan/aktivasi-akun-coretax",
     keywords: ["coretax", "aktivasi", "akun", "email", "password"],
@@ -119,60 +167,101 @@ export const services: ServiceItem[] = [
     requirements: [
       {
         id: "coretax-req-1",
-        title: "Siapkan identitas",
+        title: "NPWP 16 digit atau NIK yang telah dipadankan",
         description:
-          "Pastikan identitas yang digunakan sesuai dengan data yang terdaftar atau akan didaftarkan.",
+          "Gunakan identitas sesuai kondisi Wajib Pajak.",
       },
       {
         id: "coretax-req-2",
-        title: "Pastikan email aktif dapat diakses",
+        title: "Email aktif yang dapat diakses",
         description:
           "Email diperlukan untuk proses aktivasi atau pemulihan akun.",
       },
       {
         id: "coretax-req-3",
-        title: "Pastikan nomor telepon aktif",
+        title: "Nomor handphone terdaftar",
         description:
           "Nomor telepon dapat diperlukan untuk verifikasi atau kebutuhan layanan.",
       },
       {
         id: "coretax-req-4",
-        title: "Periksa folder spam jika email tidak masuk",
+        title: "Akses ke email atau nomor HP untuk verifikasi",
         description:
-          "Email aktivasi terkadang masuk ke folder spam atau promosi.",
+          "Periksa inbox, spam, promosi, atau SMS sesuai tujuan konfirmasi yang dipilih.",
       },
     ],
     steps: [
       {
         id: "coretax-step-1",
-        title: "Pastikan data akun sudah benar",
+        group: "Cara 1: Jika Belum Memiliki Akun DJP Online",
+        title: "Pilih aktivasi akun",
         description:
-          "Periksa email, nomor telepon, dan identitas sebelum memulai aktivasi.",
+          "Jika belum memiliki akun DJP Online, kunjungi situs Coretax DJP dan pilih opsi Aktivasi Akun Wajib Pajak.",
       },
       {
         id: "coretax-step-2",
-        title: "Buka proses aktivasi di sistem resmi",
+        group: "Cara 1: Jika Belum Memiliki Akun DJP Online",
+        title: "Cari data Wajib Pajak",
         description:
-          "Ikuti menu aktivasi akun sesuai petunjuk yang tersedia di sistem Coretax.",
-        note: "Tautan resmi akan ditambahkan setelah dikonfirmasi instansi.",
+          "Centang kotak pertanyaan Apakah Wajib Pajak sudah terdaftar, masukkan NPWP 16 digit atau NIK, lalu klik Cari.",
       },
       {
         id: "coretax-step-3",
-        title: "Periksa email aktivasi",
+        group: "Cara 1: Jika Belum Memiliki Akun DJP Online",
+        title: "Verifikasi kontak dan identitas",
         description:
-          "Buka email yang terdaftar dan cari pesan aktivasi. Periksa juga folder spam.",
+          "Isi detail kontak berupa email dan nomor ponsel yang sebelumnya terdaftar di DJP Online, lalu lakukan verifikasi identitas atau foto diri sesuai petunjuk.",
       },
       {
         id: "coretax-step-4",
-        title: "Selesaikan langkah aktivasi",
+        group: "Cara 1: Jika Belum Memiliki Akun DJP Online",
+        title: "Simpan permohonan",
         description:
-          "Ikuti instruksi pada email atau sistem hingga proses aktivasi selesai.",
+          "Centang pernyataan dan klik Simpan.",
       },
       {
         id: "coretax-step-5",
-        title: "Gunakan lupa password jika akun sudah pernah didaftarkan",
+        group: "Cara 1: Jika Belum Memiliki Akun DJP Online",
+        title: "Login dengan kata sandi sementara",
         description:
-          "Jika akun sudah ada tetapi password lupa, gunakan fitur pemulihan akun yang tersedia.",
+          "Periksa email terdaftar untuk mendapatkan Surat Penerbitan Akun Wajib Pajak, lalu login kembali menggunakan kata sandi sementara.",
+      },
+      {
+        id: "coretax-step-6",
+        group: "Cara 1: Jika Belum Memiliki Akun DJP Online",
+        title: "Buat kata sandi baru",
+        description:
+          "Buat kata sandi baru minimal 8 karakter dengan kombinasi angka dan huruf/karakter spesial, atur passphrase, lalu klik Simpan.",
+      },
+      {
+        id: "coretax-step-7",
+        group: "Cara 2: Jika Sudah Terdaftar di DJP Online / Menggunakan Lupa Kata Sandi",
+        groupDescription:
+          "Jika Wajib Pajak sudah terdaftar di DJP sebelumnya dan sistem menampilkan keterangan Wajib Pajak Sudah Memiliki Akun Wajib Pajak, gunakan opsi alternatif berikut.",
+        title: "Pilih lupa kata sandi",
+        description:
+          "Buka laman Coretax DJP dan klik tombol Lupa Kata Sandi.",
+      },
+      {
+        id: "coretax-step-8",
+        group: "Cara 2: Jika Sudah Terdaftar di DJP Online / Menggunakan Lupa Kata Sandi",
+        title: "Pilih tujuan konfirmasi",
+        description:
+          "Masukkan NPWP 16 digit atau NIK, lalu pilih tujuan konfirmasi melalui email atau nomor HP terdaftar.",
+      },
+      {
+        id: "coretax-step-9",
+        group: "Cara 2: Jika Sudah Terdaftar di DJP Online / Menggunakan Lupa Kata Sandi",
+        title: "Reset kata sandi",
+        description:
+          "Klik tautan yang dikirimkan oleh sistem ke email/HP untuk melakukan reset kata sandi.",
+      },
+      {
+        id: "coretax-step-10",
+        group: "Cara 2: Jika Sudah Terdaftar di DJP Online / Menggunakan Lupa Kata Sandi",
+        title: "Login kembali",
+        description:
+          "Buat kata sandi baru dan passphrase, lalu login kembali.",
       },
     ],
     commonIssues: [
@@ -209,7 +298,7 @@ export const services: ServiceItem[] = [
     shortDescription:
       "Panduan pembuatan kode billing untuk kebutuhan pembayaran layanan perpajakan.",
     description:
-      "Panduan ini membantu peserta PKL/Magang memahami persiapan dan langkah umum pembuatan kode billing. Jenis pembayaran dan nominal harus dikonfirmasi dengan petugas.",
+      "Ikuti langkah-langkah ringkas berikut untuk membuat kode billing pajak di Coretax.",
     iconName: "receipt",
     href: "/layanan/pembuatan-kode-billing",
     keywords: ["billing", "kode billing", "pembayaran", "tagihan"],
@@ -242,28 +331,41 @@ export const services: ServiceItem[] = [
     steps: [
       {
         id: "billing-step-1",
-        title: "Konfirmasi kebutuhan billing",
+        title: "Login ke Coretax DJP",
         description:
-          "Pastikan jenis pembayaran, masa pajak, dan nominal sudah jelas dari petugas.",
+          "Login ke portal Wajib Pajak/Coretax DJP menggunakan NIK/NPWP 16 digit dan password.",
+        note: "Catatan internal: pada kondisi pelayanan tertentu biasanya menggunakan akun petugas melalui intranet.",
       },
       {
         id: "billing-step-2",
-        title: "Masuk ke sistem resmi",
+        title: "Buka menu pembayaran",
         description:
-          "Gunakan akun yang sudah aktif untuk membuka menu pembuatan kode billing.",
+          "Masuk ke menu Pembayaran, lalu pilih submenu Layanan Pembuatan Kode Billing Secara Mandiri.",
       },
       {
         id: "billing-step-3",
-        title: "Isi data billing dengan teliti",
+        title: "Periksa identitas Wajib Pajak",
         description:
-          "Masukkan informasi sesuai arahan petugas. Periksa kembali sebelum menyimpan.",
-        note: "Kesalahan pemilihan jenis pembayaran perlu dikonfirmasi ulang.",
+          "Pastikan data identitas Wajib Pajak seperti nama dan alamat yang terisi otomatis sudah sesuai dengan profil Wajib Pajak.",
       },
       {
         id: "billing-step-4",
-        title: "Simpan dan catat kode billing",
+        title: "Isi detail pembayaran",
         description:
-          "Setelah kode billing terbentuk, simpan bukti dan informasikan kepada petugas jika diperlukan.",
+          "Isi detail pembayaran seperti Kode Akun Pajak (KAP), Kode Jenis Setoran (KJS), masa pajak, tahun pajak, dan nominal pembayaran sesuai jenis pajak yang ingin dibayar. Pastikan detailnya sesuai arahan petugas atau kebutuhan Wajib Pajak.",
+        note: "Contoh 411128-420 dapat dipahami sebagai contoh umum PPh Final UMKM Setor Sendiri, tetapi jangan dijadikan pilihan default untuk semua kasus. Jika ragu, konfirmasi kepada petugas.",
+      },
+      {
+        id: "billing-step-5",
+        title: "Buat kode billing",
+        description:
+          "Klik tombol Create Billing. Kode billing akan muncul di layar dan dapat terunduh otomatis dalam format PDF untuk siap dibayarkan.",
+      },
+      {
+        id: "billing-step-6",
+        title: "Informasikan masa aktif",
+        description:
+          "Sampaikan bahwa kode billing memiliki masa aktif selama 7 hari sejak dibuat.",
       },
     ],
     commonIssues: [

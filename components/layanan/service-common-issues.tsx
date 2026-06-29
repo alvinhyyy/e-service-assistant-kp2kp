@@ -26,7 +26,11 @@ export function ServiceCommonIssues({
         </p>
       </div>
 
-      <Accordion type="single" collapsible className="w-full">
+      <Accordion
+        type="single"
+        collapsible
+        className="w-full rounded-xl border border-primary/10 bg-card px-4 shadow-sm"
+      >
         {issues.map((issue) => (
           <AccordionItem key={issue.id} value={issue.id}>
             <AccordionTrigger className="text-left text-base hover:no-underline">

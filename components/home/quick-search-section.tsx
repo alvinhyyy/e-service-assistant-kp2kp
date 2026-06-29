@@ -4,7 +4,7 @@ import { SectionTitle } from "@/components/shared/section-title";
 export function QuickSearchSection() {
   return (
     <section id="cari-panduan" aria-labelledby="quick-search-heading">
-      <div className="space-y-6">
+      <div className="space-y-6 rounded-xl border border-primary/10 bg-card p-5 shadow-sm sm:p-6">
         <SectionTitle
           id="quick-search-heading"
           title="Cari Panduan Cepat"

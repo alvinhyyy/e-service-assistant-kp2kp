@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRightIcon } from "lucide-react";
 
 import { FaqList } from "@/components/faq/faq-list";
+import { GeneralInfoSection } from "@/components/home/general-info-section";
 import { HeroSection } from "@/components/home/hero-section";
 import { HowItWorksSection } from "@/components/home/how-it-works-section";
 import { QuickMenuSection } from "@/components/home/quick-menu-section";
@@ -22,6 +23,7 @@ export default function HomePage() {
 
       <SiteContainer className="flex flex-col gap-16 py-12 sm:gap-20 sm:py-16">
         <WelcomeSection />
+        <GeneralInfoSection />
         <QuickSearchSection />
         <QuickMenuSection />
         <HowItWorksSection />

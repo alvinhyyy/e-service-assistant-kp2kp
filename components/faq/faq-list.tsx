@@ -8,6 +8,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { Badge } from "@/components/ui/badge";
+import { FaqAnswer } from "@/components/faq/faq-answer";
 import { FAQ_CATEGORY_LABELS } from "@/modules/faq/constants";
 import type { FaqItem } from "@/types";
 
@@ -31,7 +32,11 @@ export function FaqList({
   }
 
   return (
-    <Accordion type="single" collapsible className="w-full">
+    <Accordion
+      type="single"
+      collapsible
+      className="w-full rounded-xl border border-primary/10 bg-card px-4 shadow-sm"
+    >
       {visibleItems.map((item) => (
         <AccordionItem key={item.id} value={item.id}>
           <AccordionTrigger className="gap-3 text-left text-base hover:no-underline">
@@ -45,7 +50,7 @@ export function FaqList({
             </span>
           </AccordionTrigger>
           <AccordionContent className="space-y-4 text-muted-foreground">
-            <p className="leading-relaxed">{item.answer}</p>
+            <FaqAnswer answer={item.answer} />
             {item.relatedServiceSlug ? (
               <Link
                 href={`/layanan/${item.relatedServiceSlug}`}

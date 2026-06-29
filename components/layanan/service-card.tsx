@@ -3,6 +3,7 @@ import { ArrowRightIcon } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { ServiceIcon } from "@/components/layanan/service-icon";
 import {
   Card,
   CardContent,
@@ -12,7 +13,6 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import {
-  getServiceIcon,
   getServiceStatusLabel,
   getServiceStatusVariant,
 } from "@/modules/layanan/mapper";
@@ -25,21 +25,20 @@ type ServiceCardProps = {
 };
 
 export function ServiceCard({ service, className }: ServiceCardProps) {
-  const Icon = getServiceIcon(service.iconName);
   const statusLabel = getServiceStatusLabel(service.status);
   const statusVariant = getServiceStatusVariant(service.status);
 
   return (
     <Card
       className={cn(
-        "flex h-full flex-col transition-shadow hover:shadow-sm",
+        "flex h-full flex-col ring-primary/10 transition-shadow hover:shadow-sm hover:ring-primary/20",
         className,
       )}
     >
       <CardHeader className="space-y-4">
         <div className="flex items-start justify-between gap-3">
           <div className="flex size-10 items-center justify-center rounded-lg bg-primary/10 text-primary">
-            <Icon aria-hidden="true" className="size-5" />
+            <ServiceIcon iconName={service.iconName} className="size-5" />
           </div>
           <Badge variant={statusVariant} className="shrink-0">
             {statusLabel}

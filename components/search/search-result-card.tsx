@@ -28,7 +28,7 @@ export function SearchResultCard({ result, className }: SearchResultCardProps) {
   return (
     <article
       className={cn(
-        "rounded-xl border border-border bg-card p-4 transition-shadow hover:shadow-sm",
+        "rounded-xl border border-primary/10 bg-card p-4 transition-shadow hover:shadow-sm hover:ring-1 hover:ring-primary/20",
         className,
       )}
     >

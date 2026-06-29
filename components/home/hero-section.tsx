@@ -7,10 +7,13 @@ import { Button } from "@/components/ui/button";
 
 export function HeroSection() {
   return (
-    <section className="border-b border-border bg-muted/30">
+    <section className="border-b border-border bg-[linear-gradient(135deg,var(--accent)_0%,var(--background)_55%,var(--secondary)_100%)]">
       <SiteContainer className="py-12 sm:py-16">
         <div className="max-w-3xl space-y-6">
-          <Badge variant="secondary" className="rounded-md px-2.5 py-1">
+          <Badge
+            variant="secondary"
+            className="rounded-md border-primary/15 px-2.5 py-1 text-primary"
+          >
             Portal Digital PKL/Magang
           </Badge>
 

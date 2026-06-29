@@ -9,7 +9,7 @@ export const chatTemplates: ChatTemplate[] = [
     description:
       "Pembuka percakapan untuk menyambut Wajib Pajak dengan sopan sebelum layanan dimulai.",
     content:
-      "Selamat pagi/siang, Bapak/Ibu [Nama Wajib Pajak].\n\nTerima kasih telah menghubungi layanan KP2KP Banjarnegara. Saya [Nama Petugas] akan membantu sesuai informasi yang Bapak/Ibu sampaikan.\n\nMohon disesuaikan kembali isi pesan ini dengan layanan yang sedang ditangani sebelum dikirim.",
+      "Selamat pagi/siang, Bapak/Ibu [Nama Wajib Pajak].\n\nTerima kasih telah menghubungi layanan KP2KP Banjarnegara. Saya [Nama Petugas] akan membantu sesuai informasi yang Bapak/Ibu sampaikan.",
     keywords: ["salam", "pembuka", "pelayanan", "awal chat"],
     status: "ACTIVE",
     updatedAt: "2026-06-26",
@@ -79,20 +79,6 @@ export const chatTemplates: ChatTemplate[] = [
     updatedAt: "2026-06-29",
   },
   {
-    id: "template-npwp-lengkapi-data",
-    slug: "permintaan-melengkapi-data-pendaftaran",
-    title: "Permintaan melengkapi data pendaftaran",
-    category: "NPWP",
-    description:
-      "Meminta Wajib Pajak melengkapi dokumen pendaftaran tanpa menyalahkan.",
-    content:
-      "Bapak/Ibu [Nama Wajib Pajak], berdasarkan pengecekan awal, masih ada informasi atau dokumen yang perlu dilengkapi, yaitu [Dokumen yang Kurang].\n\nMohon Bapak/Ibu melengkapi dokumen tersebut agar proses pendaftaran dapat ditinjau kembali oleh petugas.\n\nJangan mencantumkan data pribadi sensitif pada portal ini. Sesuaikan pesan sebelum dikirim.",
-    keywords: ["npwp", "data kurang", "dokumen kurang", "lengkapi"],
-    relatedServiceSlug: "pendaftaran-npwp",
-    status: "ACTIVE",
-    updatedAt: "2026-06-26",
-  },
-  {
     id: "template-aktivasi-panduan-awal-coretax",
     slug: "panduan-awal-aktivasi-akun-coretax",
     title: "Panduan awal aktivasi akun Coretax",
@@ -100,8 +86,16 @@ export const chatTemplates: ChatTemplate[] = [
     description:
       "Panduan pembuka untuk Wajib Pajak yang perlu mengaktifkan akun Coretax.",
     content:
-      "Bapak/Ibu [Nama Wajib Pajak], untuk aktivasi akun Coretax, silakan pastikan alamat email yang digunakan masih aktif dan dapat diakses.\n\nIkuti instruksi aktivasi pada sistem resmi. Jika terdapat kendala, sampaikan jenis kendalanya tanpa mengirim kata sandi atau kode OTP.\n\nTemplate ini harus disesuaikan dengan kondisi Bapak/Ibu sebelum dikirim.",
-    keywords: ["coretax", "aktivasi akun", "akun", "email"],
+      "Halo Kak, selamat pagi/siang/sore. 😊\n\nUntuk aktivasi akun Coretax dapat dilakukan secara mandiri melalui https://coretaxdjp.pajak.go.id/.\n\nSebelum memulai, mohon siapkan:\n📌 NPWP (16 digit) atau NIK yang telah dipadankan dengan NPWP.\n📌 Alamat email aktif yang dapat diakses.\n📌 Nomor HP aktif.\n\nApabila belum memiliki akun DJP Online:\n\n1. Pilih menu Aktivasi Akun Wajib Pajak.\n2. Masukkan NPWP/NIK, kemudian klik Cari.\n3. Isi alamat email dan nomor HP yang terdaftar, lalu lakukan verifikasi identitas (foto diri).\n4. Klik Simpan.\n5. Cek email untuk memperoleh kata sandi sementara.\n6. Login menggunakan kata sandi sementara tersebut, kemudian buat kata sandi baru dan Passphrase.\n\nApabila muncul keterangan \"Wajib Pajak Sudah Memiliki Akun Wajib Pajak\":\nSilakan pilih menu Lupa Kata Sandi, kemudian lakukan reset kata sandi melalui email atau nomor HP yang terdaftar. Setelah berhasil, buat kata sandi baru dan Passphrase, lalu login kembali.\n\nApabila selama proses aktivasi mengalami kendala (misalnya email atau nomor HP tidak dapat diverifikasi, kode verifikasi tidak diterima, atau data kontak sudah tidak dapat diakses), silakan menghubungi kami kembali atau datang ke KPP/KP2KP terdekat agar dapat dibantu oleh petugas.\n\nTerima kasih. 🙏",
+    keywords: [
+      "coretax",
+      "aktivasi akun",
+      "akun",
+      "email",
+      "nomor hp",
+      "lupa kata sandi",
+      "passphrase",
+    ],
     relatedServiceSlug: "aktivasi-akun-coretax",
     status: "ACTIVE",
     updatedAt: "2026-06-26",
@@ -114,8 +108,16 @@ export const chatTemplates: ChatTemplate[] = [
     description:
       "Arahan aman saat Wajib Pajak belum menerima email aktivasi.",
     content:
-      "Bapak/Ibu [Nama Wajib Pajak], apabila email aktivasi belum diterima, silakan cek folder inbox, spam, promosi, atau junk mail terlebih dahulu.\n\nPastikan alamat email yang digunakan sudah sesuai dengan data pada sistem. Jika masih belum masuk, petugas dapat membantu melakukan pengecekan lanjutan.\n\nJangan mengirimkan kode OTP atau kata sandi melalui chat.",
-    keywords: ["email aktivasi", "tidak masuk", "spam", "coretax"],
+      "Halo Bapak/Ibu, selamat pagi/siang/sore. 😊\n\nApabila email aktivasi belum diterima, silakan lakukan pengecekan terlebih dahulu dengan cara berikut:\n\n* Pastikan alamat email yang digunakan sudah benar.\n* Periksa folder Inbox, Spam, Promosi, atau Junk Mail.\n* Pastikan kapasitas penyimpanan email tidak penuh.\n\nApabila email aktivasi tetap belum diterima dan Bapak/Ibu ingin mengganti alamat email yang terdaftar, perubahan email hanya dapat dilakukan dengan datang langsung ke KPP/KP2KP terdekat untuk dibantu oleh petugas.\n\nTerima kasih. 🙏",
+    keywords: [
+      "email aktivasi",
+      "tidak masuk",
+      "spam",
+      "promosi",
+      "junk mail",
+      "ganti email",
+      "coretax",
+    ],
     relatedServiceSlug: "aktivasi-akun-coretax",
     status: "ACTIVE",
     updatedAt: "2026-06-26",
@@ -152,46 +154,6 @@ export const chatTemplates: ChatTemplate[] = [
       "nominal",
     ],
     relatedServiceSlug: "pembuatan-kode-billing",
-    status: "ACTIVE",
-    updatedAt: "2026-06-26",
-  },
-  {
-    id: "template-billing-konfirmasi-data",
-    slug: "permintaan-konfirmasi-data-billing",
-    title: "Permintaan konfirmasi data billing",
-    category: "BILLING",
-    description:
-      "Meminta konfirmasi data billing sebelum proses dilanjutkan.",
-    content:
-      "Bapak/Ibu [Nama Wajib Pajak], sebelum proses kode billing dilanjutkan, mohon periksa kembali informasi berikut:\n\nJenis pembayaran: [Jenis Pembayaran]\nMasa pajak: [Masa Pajak]\nNominal: [Nominal]\n\nPastikan data sudah sesuai dengan arahan petugas. Template ini tidak menyatakan data benar sebelum pengecekan selesai.",
-    keywords: ["billing", "konfirmasi", "nominal", "jenis pembayaran"],
-    relatedServiceSlug: "pembuatan-kode-billing",
-    status: "ACTIVE",
-    updatedAt: "2026-06-26",
-  },
-  {
-    id: "template-follow-up-dokumen-belum-lengkap",
-    slug: "follow-up-dokumen-belum-lengkap",
-    title: "Follow-up dokumen belum lengkap",
-    category: "FOLLOW_UP",
-    description:
-      "Tindak lanjut sopan ketika dokumen pendukung belum lengkap.",
-    content:
-      "Bapak/Ibu [Nama Wajib Pajak], kami ingin mengingatkan bahwa dokumen [Dokumen yang Kurang] masih perlu dilengkapi agar layanan dapat ditinjau kembali.\n\nSilakan lengkapi dokumen tersebut sesuai arahan petugas. Jika ada kendala dalam menyiapkan dokumen, Bapak/Ibu dapat menyampaikan kendalanya secara umum tanpa mengirim data pribadi sensitif.",
-    keywords: ["follow up", "dokumen", "belum lengkap", "tindak lanjut"],
-    status: "ACTIVE",
-    updatedAt: "2026-06-26",
-  },
-  {
-    id: "template-kendala-hubungi-petugas",
-    slug: "arahan-menghubungi-petugas-untuk-kendala",
-    title: "Arahan menghubungi petugas untuk kendala lanjutan",
-    category: "TROUBLESHOOTING",
-    description:
-      "Arahan saat kendala tidak dapat diselesaikan melalui panduan awal.",
-    content:
-      "Bapak/Ibu [Nama Wajib Pajak], kendala yang Bapak/Ibu sampaikan memerlukan pengecekan lanjutan oleh petugas.\n\nMohon sampaikan ringkasan kendala, layanan yang digunakan, dan waktu kejadian secara umum. Jangan mengirim kata sandi, kode OTP, NIK, NPWP, atau data pribadi lain melalui portal ini.\n\nPesan ini perlu disesuaikan dengan kondisi layanan sebelum dikirim.",
-    keywords: ["kendala", "troubleshooting", "petugas", "lanjutan"],
     status: "ACTIVE",
     updatedAt: "2026-06-26",
   },

@@ -49,9 +49,10 @@ export function GeneralInfoSection() {
         </div>
 
         <p className="rounded-lg border border-secondary bg-secondary/70 px-4 py-3 text-sm leading-relaxed text-secondary-foreground">
-          Mahasiswa/siswa PKL/Magang dapat menyesuaikan atau fleksibel
-          menggunakan seragam sekolah maupun pakaian bebas, yang penting sopan
-          dan rapi.
+          Mahasiswa/siswa PKL/Magang dapat menggunakan seragam sekolah maupun
+          pakaian bebas yang sopan dan rapi. Penggunaan pakaian dapat
+          disesuaikan dengan ketentuan dari sekolah atau perguruan tinggi
+          masing-masing.
         </p>
       </div>
     </section>

@@ -5,7 +5,6 @@ import { Badge } from "@/components/ui/badge";
 import { ExternalLinkButton } from "@/components/shared/external-link-button";
 import { InfoBanner } from "@/components/shared/info-banner";
 import { ServiceChecklist } from "@/components/layanan/service-checklist";
-import { ServiceCommonIssues } from "@/components/layanan/service-common-issues";
 import { ServiceIcon } from "@/components/layanan/service-icon";
 import { ServiceStepList } from "@/components/layanan/service-step-list";
 import { ServiceVideo } from "@/components/layanan/service-video";
@@ -105,8 +104,6 @@ export function ServiceDetail({
               </ul>
             </section>
           ))}
-
-          <ServiceCommonIssues issues={service.commonIssues} />
 
           <section className="space-y-4" aria-labelledby="related-faq-heading">
             <div>

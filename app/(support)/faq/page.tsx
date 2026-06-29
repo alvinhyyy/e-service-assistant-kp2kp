@@ -80,8 +80,8 @@ export default async function FaqPage({ searchParams }: FaqPageProps) {
                   panduan.
                 </li>
                 <li>
-                  Ketika pengguna meminta keputusan atau penjelasan perpajakan
-                  resmi.
+                  Ketika Wajib Pajak meminta penjelasan perpajakan yang cukup
+                  kompleks.
                 </li>
               </ul>
             </div>
